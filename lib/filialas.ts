@@ -1,1 +1,1 @@
-export const FILIALAS_CAPACITY = 52;
+export const FILIALAS_CAPACITY = 48;

@@ -173,6 +173,12 @@
 .cancelConfirm:hover:not(:disabled) { background: #982b2a; }
 
 .busCard { padding: clamp(22px, 3vw, 36px); }
+.organizers { margin-bottom: 28px; padding-bottom: 27px; border-bottom: 1px solid #dce8e5; }
+.organizers h2 { margin: 8px 0 16px; color: #183242; font-family: var(--font-heading), sans-serif; font-size: clamp(1.6rem, 2.5vw, 2.1rem); }
+.organizers ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.organizers li { display: grid; gap: 4px; padding: 13px 15px; border: 1px solid #d9e8e4; border-radius: 13px; background: #f5faf8; }
+.organizers strong { color: #175961; font-size: .92rem; }
+.organizers li span { color: #607981; font-size: .82rem; line-height: 1.45; }
 .busHeading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .busHeading h2 { margin-bottom: 0; }
 .countBadge { display: grid; justify-items: center; min-width: 108px; padding: 11px; border-radius: 17px; background: #e7f6f1; color: #0a7770; }
@@ -217,6 +223,7 @@
   .introStrip > div { padding: 19px 22px; }
   .registrationArea { margin-top: 16px; }
   .formCard, .busCard { border-radius: 22px; }
+  .organizers ul { grid-template-columns: 1fr; }
   .passengerList { gap: 10px; padding-inline: 0; }
   .passenger { padding: 9px; }
   .passenger strong { font-size: .77rem; }

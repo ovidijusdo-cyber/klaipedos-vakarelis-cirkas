@@ -82,7 +82,7 @@ export async function POST(request: Request) {
         return NextResponse.json({ error: "Šis vardas ir pavardė jau įrašyti." }, { status: 409 });
       }
       if (registrations.length >= FILIALAS_CAPACITY) {
-        return NextResponse.json({ error: "Registracija užpildyta: visos 52 vietos užimtos." }, { status: 409 });
+        return NextResponse.json({ error: `Registracija užpildyta: visos ${FILIALAS_CAPACITY} vietos užimtos.` }, { status: 409 });
       }
 
       const next = [...registrations, { id: randomUUID(), fullName, createdAt: new Date().toISOString() }];

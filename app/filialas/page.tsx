@@ -186,7 +186,7 @@ export default function FilialasPage() {
             <span className={styles.sectionKicker}>VIETA NORINČIŲJŲ SĄRAŠE</span>
             <h2 id="register-title">Norėtum vykti?</h2>
             <p>Jei ši kelionė tave domina, įrašyk vardą ir pavardę. Tai tik preliminari registracija norinčiųjų skaičiui įvertinti, o ne apmokėjimas ar patvirtinta vieta autobuse.</p>
-            {!loading && !loadError ? <p className={styles.capacityNotice} role="status">{isFull ? "Registracija užpildyta: visos 52 vietos užimtos." : `Liko ${placesLeft} iš ${FILIALAS_CAPACITY} vietų.`}</p> : null}
+            {!loading && !loadError ? <p className={styles.capacityNotice} role="status">{isFull ? `Registracija užpildyta: visos ${FILIALAS_CAPACITY} vietos užimtos.` : `Liko ${placesLeft} iš ${FILIALAS_CAPACITY} vietų.`}</p> : null}
             <form onSubmit={register}>
               <label className={styles.nameLabel} htmlFor="traveler-name">Vardas Pavardė</label>
               <input
@@ -222,6 +222,16 @@ export default function FilialasPage() {
           </div>
 
           <div className={styles.busCard} aria-labelledby="bus-title">
+            <section className={styles.organizers} aria-labelledby="organizers-title">
+              <span className={styles.sectionKicker}>KELIONĖS KOMANDA</span>
+              <h2 id="organizers-title">Organizatoriai</h2>
+              <ul>
+                <li><strong>Marius Jokubaitis</strong><span>Atsakingas už komunikaciją su filialu ir bendrą vykimą</span></li>
+                <li><strong>Robertas Anužis</strong><span>Atsakingas už autobusą ir kelionės organizavimą</span></li>
+                <li><strong>Irmantas Valentukevičius</strong><span>Atsakingas už apgyvendinimą</span></li>
+                <li><strong>Ovidijus Domkus</strong><span>Atsakingas už rezervacijos sistemą ir keleivių rinkimą</span></li>
+              </ul>
+            </section>
             <div className={styles.busHeading}>
               <div>
                 <span className={styles.sectionKicker}>BŪSIMI KELEIVIAI</span>
